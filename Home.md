@@ -1,0 +1,1 @@
+Predicting-Loan-Defaults is a collection of Jupiter notebooks in python showing a structured approach to predictive modeling of binary classification problems. More on: https://towardsai.blogspot.com/2018/04/predicting-loan-defaults-1-problem.html
